@@ -1,0 +1,24 @@
+<svg width="800" height="500" xmlns="http://www.w3.org/2000/svg">
+<rect width="100%" height="100%" fill="white" />
+<rect x="60.0" y="80.72727272727275" width="32.0" height="359.27272727272725" fill="green" />
+<rect x="94.0" y="260.3636363636364" width="32.0" height="179.63636363636363" fill="green" />
+<rect x="128.0" y="267.27272727272725" width="32.0" height="172.72727272727272" fill="green" />
+<rect x="162.0" y="370.9090909090909" width="32.0" height="69.0909090909091" fill="green" />
+<rect x="196.0" y="364.0" width="32.0" height="76.0" fill="green" />
+<rect x="230.0" y="364.0" width="32.0" height="76.0" fill="green" />
+<rect x="264.0" y="377.8181818181818" width="32.0" height="62.18181818181818" fill="green" />
+<rect x="298.0" y="398.54545454545456" width="32.0" height="41.45454545454545" fill="green" />
+<rect x="332.0" y="440.0" width="32.0" height="0.0" fill="green" />
+<rect x="366.0" y="440.0" width="32.0" height="0.0" fill="green" />
+<rect x="400.0" y="440.0" width="32.0" height="0.0" fill="green" />
+<rect x="434.0" y="440.0" width="32.0" height="0.0" fill="green" />
+<rect x="468.0" y="94.54545454545456" width="32.0" height="345.45454545454544" fill="green" />
+<rect x="502.0" y="115.27272727272731" width="32.0" height="324.7272727272727" fill="green" />
+<rect x="536.0" y="163.63636363636363" width="32.0" height="276.3636363636364" fill="green" />
+<rect x="570.0" y="225.81818181818184" width="32.0" height="214.18181818181816" fill="green" />
+<rect x="604.0" y="142.90909090909088" width="32.0" height="297.0909090909091" fill="green" />
+<rect x="638.0" y="60.0" width="32.0" height="380.0" fill="green" />
+<rect x="672.0" y="94.54545454545456" width="32.0" height="345.45454545454544" fill="green" />
+<rect x="706.0" y="205.0909090909091" width="32.0" height="234.9090909090909" fill="green" />
+<text x="400.0" y="490" text-anchor="middle">Commission Rate</text>
+</svg>

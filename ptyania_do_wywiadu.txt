@@ -1,0 +1,23 @@
+  1. O proces wsparcia (Hipoteza: Support to darmowy outsourcing)
+  > „Doroto/Kamilu, opisz mi proszę krok po kroku, co robicie w zespole, gdy w panelu pojawia się błąd lub niejasność. Ile takich sytuacji mieliście wczoraj?”
+   * Dlaczego to? Sprawdzamy, czy support to "ostatnia deska ratunku", czy standardowy krok w ich procesie (bo jest darmowy).
+
+  2. O wartość wsparcia (Hipoteza: Excessive usage)
+  > „Bartku, kiedy ostatnio Twój zespół spędził więcej niż godzinę na czacie z naszym wsparciem? Czego dotyczyła ta sprawa i jak wpłynęła na Waszą sprzedaż tego dnia?”
+   * Dlaczego to? U Bartka szukamy dowodu na to, że nasza obsługa to dla niego realna wartość biznesowa, za którą mógłby zapłacić (pakiet premium).
+
+  3. O marketing i ROI (Hipoteza: Marketing to dotacja, nie inwestycja)
+  > „Jak wybieraliście produkty do ostatniej akcji promocyjnej? Co by się stało z ich sprzedażą, gdybyśmy nie dali im dodatkowej ekspozycji?”
+   * Dlaczego to? Szukamy dowodu na to, czy oni w ogóle liczą ROI z naszych działań, czy po prostu biorą "darmowy ruch" (Retail Media Readiness).
+
+  4. O gotowość na system Ads (Hipoteza: Zapłacą za ekspozycję)
+  > „Opowiedzcie o sytuacji z ostatniego miesiąca, gdy zależało Wam na szybkim wyprzedaniu konkretnego towaru. Jakie płatne działania podjęliście poza FashionHero?”
+   * Dlaczego to? Jeśli płacą w Google/Meta, to znaczy, że mają budżet na Ads — musimy tylko wiedzieć, dlaczego nie u nas.
+
+  5. O niewidzialność kosztów zwrotów (Hipoteza: Prowizja maskuje problem)
+  > „Bartku, przy Twojej skali zwroty są codziennością. Kiedy ostatnio zrezygnowałeś z jakiegoś dostawcy lub modelu tylko dlatego, że klienci go za często zwracali?”
+   * Dlaczego to? Sprawdzamy, czy niski koszt obsługi (wynikający z niskiej prowizji) nie sprawia, że Bartek "zaśmieca" platformę towarami o słabej jakości.
+
+  6. O analizę zyskowności (Ślady wysiłku)
+  > „Pokaż mi proszę arkusz lub narzędzie, w którym liczysz, ile zostaje Ci 'na rękę' po sprzedaży na FashionHero. Jak często do niego zaglądasz?”
+   * Dlaczego to? To jest kluczowe. Jeśli liczą to rzadko, to Twoje nowe opłaty (Return Fee) muszą być bardzo wyraźne, żeby wymusić zmianę zachowania.
