@@ -11,7 +11,7 @@ graph TD
     Opp2["<b>Seryjni Zwracacze</b><br/>'Tracimy miliony na darmowych zwrotach'<br/>PRES: 17/20"]
     Opp3["<b>Ceny (Dorota)</b><br/>'Tracę czas na ręczne sprawdzanie cen'<br/>PRES: 15/20"]
     Opp4["<b>Operacje (SaaS)</b><br/>'Szukam automatyzacji opisów/zdjęć'<br/>PRES: 13/20"]
-    Opp5["<b>Trendy (Bartek)</b><br/>'Chcę przestać zgadywać co się sprzeda'<br/>PRES: 12/20"]
+    Opp5["<b>Trendy (Bartek)</b><br/>'Chcę przestać zgadywać co się sprzeda'<br/>PRES: 17/20"]
     Opp6["<b>Benefity Premium</b><br/>'Niska stopa zwrotu nie daje mi korzyści'<br/>PRES: 10/20"]
 
     O1 --> Opp1
@@ -70,8 +70,8 @@ graph TD
     Sol3 --> Test3c
 
     %% Bartek / Dashboard
-    Test5a["<b>* Pre-sell PDF *</b><br/>Sprzedaż raportu ręcznego<br/>Sukces: 3/10 kupi"]
-    Test5b["<b>Landing Page Demo</b><br/>CTR w 'Poproś o Demo'<br/>Sukces: >5% CTR"]
+    Test5a["<b>* Demo Panelu *</b><br/>Zapis na Early Access po interakcji z demo<br/>Sukces: >20% konwersji (Lead Gen)"]
+    Test5b["<b>Landing Page Demo</b><br/>CTR w przycisk 'Zobacz Demo'<br/>Sukces: >10% CTR"]
     Test5c["<b>Data Moat Audit</b><br/>Unikalne wglądy vs Google Trends<br/>Sukces: >3 przewagi"]
 
     Sol5 --> Test5a
